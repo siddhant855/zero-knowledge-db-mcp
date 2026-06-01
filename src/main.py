@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Phase 5: MCP Server Wiring
+
 mcp = FastMCP("self-documenting-zero-knowledge-mcp-server")
 
 try:
@@ -23,6 +23,6 @@ except ImportError:
 
 
 if __name__ == "__main__":
-    # Runs the server using stdio transport by default
+    
     print("Starting Self-Documenting Zero-Knowledge MCP Server via stdio...", flush=True)
     mcp.run()
